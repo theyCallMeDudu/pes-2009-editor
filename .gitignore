@@ -1,0 +1,17 @@
+# Arquivos do jogo, materiais de terceiros e saídas locais
+*.img
+*.bin
+*.iso
+*.exe
+*.png
+*.jpg
+*.bmp
+*.dds
+assets/
+backups/
+build/
+dist/
+__pycache__/
+*.spec
+.env
+.claude/settings.local.json
