@@ -5,4 +5,5 @@
 - [x] 0.2 `CLAUDE.md` e `PROGRESS.md`
 - [x] 0.3 Skills por responsabilidade: `pes-formatos`, `pes-itens`, `pes-kitserver`, `pes-seguranca`
 - [x] 0.4 Python 3.12 instalado (falta o Pillow, só a partir da 1.2)
-- [ ] 1.1 Ler o AFS e listar as entradas  <- próxima
+- [x] 1.1 Ler o AFS e listar as entradas (`src/afs.py`)
+- [ ] 1.2 Exportar galeria para identificar cada posição  <- próxima (exige Pillow e o formato das texturas)
