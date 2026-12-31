@@ -20,7 +20,7 @@ Planejamento e documentação. **Ainda não há programa para executar.**
 
 - [Plano por fases](docs/PLANO.md)
 - [Andamento](PROGRESS.md)
-- [Notas técnicas](.claude/skills/pes2009-modding/SKILL.md)
+- [Notas técnicas](.claude/skills)
 
 ## O que este repositório não contém
 
